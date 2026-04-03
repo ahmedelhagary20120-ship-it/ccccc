@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض صورة متجاوبة</title>
+    <style>
+        /* إعدادات الصفحة لجعلها تأخذ كامل الشاشة */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            justify-content: center; /* توسيط الصورة عرضياً */
+            align-items: center;     /* توسيط الصورة طولياً */
+            background-color: #000;  /* لون خلفية أسود لتبدو الصورة بشكل أفضل */
+            overflow: hidden;        /* منع ظهور أشرطة التمرير إذا لم تكن هناك حاجة */
+        }
+
+        /* تنسيق الصورة لتكون متجاوبة */
+        .responsive-img {
+            max-width: 100%;  /* لا تتعدى عرض الشاشة */
+            max-height: 100%; /* لا تتعدى طول الشاشة */
+            object-fit: contain; /* يحافظ على أبعاد الصورة دون تمطيطها */
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+    <img src="https://i.postimg.cc/FzpkWsp1/Whats-App-Image-2026-03-17-at-3-26-18-AM.jpg" 
+         alt="My Certificate" 
+         class="responsive-img">
+
+</body>
+</html>
